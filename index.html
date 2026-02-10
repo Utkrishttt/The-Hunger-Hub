@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hunger Hub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Poppins',sans-serif;
+    margin:0;
+    scroll-behavior:smooth;
+}
+
+.navbar{
+    background:#0d0d0d;
+    padding:18px 0;
+}
+.navbar-brand{
+    font-weight:700;
+    font-size:26px;
+    letter-spacing:1px;
+}
+.nav-link{
+    color:white !important;
+    margin-left:20px;
+}
+
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1555992336-03a23c7b20ee') center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+.hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+.hero h1{
+    font-size:70px;
+    font-weight:700;
+}
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+/* SECTIONS */
+section{
+    padding:90px 0;
+}
+.section-title{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:60px;
+}
+
+/* ABOUT */
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* MENU CARDS */
+.menu-card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+.menu-card img{
+    border-top-left-radius:12px;
+    border-top-right-radius:12px;
+    height:200px;
+    object-fit:cover;
+}
+
+/* GALLERY */
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    height:200px;
+    object-fit:cover;
+}
+
+/* CONTACT */
+.contact-box{
+    background:#111;
+    color:white;
+    padding:50px;
+    border-radius:12px;
+}
+
+/* FOOTER */
+footer{
+    background:#0d0d0d;
+    color:white;
+    text-align:center;
+    padding:25px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">The Hunger Hub</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">☰</button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Reservation</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>The Hunger Hub</h1>
+    <p>Where Great Food Meets Great Mood</p>
+    <a href="#menu" class="btn btn-warning btn-lg">Explore Menu</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">Our Story</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1200" 
+     alt="Our Story" 
+     style="width:100%; max-height:350px; object-fit:cover; border-radius:10px; display:block;">
+
+      </div>
+      <div class="col-md-6">
+        <p>
+          The Hunger Hub is more than a restaurant — it's a place where flavors,
+          comfort, and memories come together. We serve freshly prepared dishes
+          crafted with passion and quality ingredients in a warm environment.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Popular Dishes</h2>
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="card menu-card">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+          <div class="card-body">
+            <h5>Chicken Burger</h5>
+            <p>Juicy grilled chicken with veggies</p>
+            <strong>Rs.350</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card menu-card">
+          <img src="https://images.pexels.com/photos/1435907/pexels-photo-1435907.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veg Pizza">
+
+          <div class="card-body">
+            <h5>Veg Pizza</h5>
+            <p>Cheese loaded fresh pizza</p>
+            <strong>Rs.500</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card menu-card">
+          <img src="1.jpg">
+          <div class="card-body">
+            <h5>French Fries</h5>
+            <p>Golden crispy fries</p>
+            <strong>Rs.200</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card menu-card">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+          <div class="card-body">
+            <h5>Cold Coffee</h5>
+            <p>Chilled coffee with ice cream</p>
+            <strong>Rs.180</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <h2 class="section-title">Gallery</h2>
+    <div class="row g-4 gallery">
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Reservation</h2>
+    <div class="contact-box text-center">
+      <p><strong>Phone:</strong> +977-9800000009</p>
+      <p><strong>Location:</strong> Bhaktapur, Nepal</p>
+      <p>Open Daily: 10 AM – 10 PM</p>
+    </div>
+  </div>
+</section>
+<section id="reservation" class="reservation">
+  <h2>Book a Table</h2>
+  <form
+  action="https://formspree.io/f/xaqbrzzz"
+  method="POST"
+>
+    <input type="text" name=" Name   " placeholder="Your Name" required>
+    <input type="email" name="       Email          " placeholder="Your Email" required>
+    <input type="tel" name="Phone" placeholder="Phone Number" required>
+    <select name="Guests" required>
+      <option value="">Number of Guests</option>
+      <option value="1">1 Person</option>
+      <option value="2">2 People</option>
+      <option value="3">3 People</option>
+      <option value="4">4 People</option>
+      <option value="5">5 People</option>
+      <option value="6">6+ People</option>
+    </select>
+            <select id="table" name="Table">
+                <option value="window">Table Preference</option>
+                <option value="window">Window</option>
+                <option value="center">Center</option>
+                <option value="outdoor">Outdoor</option>
+                <option value="any">No preference</option>
+            </select>
+    <input type="time" name="Time" required>
+    <textarea name="Message" placeholder="Special Requests (Optional)" rows="4"></textarea>
+    <button type="submit">Reserve Now</button>
+  </form>
+
+  <style>
+    .reservation {
+      padding: 40px;
+      background: #fff3e0;
+      text-align: center;
+    }
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    form input, form select, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    form button {
+      background: #ff6347;
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #e5533d;
+    }
+  </style>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  © 2026 The Hunger Hub | All Rights Reserved
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
